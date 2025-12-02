@@ -20,6 +20,7 @@ import BreedIdentifier from "./component/services/BreedIdentifier";
 import NameGenerator from "./component/services/NameGenerator";
 
 import './App.css';
+import Services from "./component/Services";
 
 function App() {
   return (
@@ -29,10 +30,13 @@ function App() {
         <main className="main-content">
           <Routes>
             {/* Public Routes */}
-            <Route path="/login" element={<Login />} />
-            <Route path="/signup" element={<Signup />} />
+            <Route path="/home" element={<HomePage />} />
+            <Route path="/services" element={<ServicesPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/signup" element={<Signup />} />
+            <Route path="/login" element={<Login />} />
+
             
             {/* Protected Routes - Require Login */}
             <Route path="/dashing" element={
@@ -40,19 +44,7 @@ function App() {
                 <Dashing />
               </ProtectedRoute>
             } />
-            
-            <Route path="/home" element={
-              <ProtectedRoute>
-                <HomePage />
-              </ProtectedRoute>
-            } />
-            
-            <Route path="/services" element={
-              <ProtectedRoute>
-                <ServicesPage />
-              </ProtectedRoute>
-            } />
-
+           
             {/* Individual Service Routes - All Protected */}
             <Route path="/services/age-calculator" element={
               <ProtectedRoute>

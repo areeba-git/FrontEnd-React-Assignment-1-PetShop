@@ -281,7 +281,7 @@ const Contact = () => {
       </section>
 
       {/* === EMERGENCY SECTION === */}
-      <section id="emergency-section" className="py-16 px-4 bg-red-50">
+      <section id="emergency-section" className="py-16 px-4 bg-red-70">
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-3xl shadow-2xl p-8">
             <div className="text-center mb-8">

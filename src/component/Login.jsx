@@ -24,6 +24,26 @@ const Login = () => {
   
   const navigate = useNavigate();
 
+
+  // After successful login in your Login component:
+const handleLoginSuccess = async (formData) => {
+  try {
+    const response = await loginUser(formData);
+    
+    // Store auth data
+    localStorage.setItem('authToken', response.token);
+    localStorage.setItem('userData', JSON.stringify(response.user));
+    
+    // Force Navbar to update by triggering a storage event
+    window.dispatchEvent(new Event('storage'));
+    
+    // Navigate to dashboard
+    navigate('/dashing');
+  } catch (error) {
+    // Handle error
+  }
+};
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);

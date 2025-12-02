@@ -24,12 +24,12 @@ const About = () => {
   ];
 
   const milestones = [
-    { year: "2018", event: "Founded with a vision for better pet care", icon: "🎯" },
-    { year: "2019", event: "Expanded to full-service pet wellness", icon: "🌱" },
-    { year: "2020", event: "Launched virtual consultations", icon: "💡" },
-    { year: "2021", event: "Industry Excellence Award", icon: "🏆" },
-    { year: "2022", event: "Veterinary school partnerships", icon: "🔬" },
-    { year: "2023", event: "Multiple locations & community outreach", icon: "🚀" }
+    { year: "2020", event: "Founded with a vision for better pet care", icon: "🎯" },
+    { year: "2021", event: "Expanded to full-service pet wellness", icon: "🌱" },
+    { year: "2022", event: "Launched virtual consultations", icon: "💡" },
+    { year: "2023", event: "Industry Excellence Award", icon: "🏆" },
+    { year: "2024", event: "Veterinary school partnerships", icon: "🔬" },
+    { year: "2025", event: "Multiple locations & community outreach", icon: "🚀" }
   ];
 
   const values = [

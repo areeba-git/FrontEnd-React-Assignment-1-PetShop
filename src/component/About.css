@@ -86,7 +86,7 @@
 /* Values Section */
 .values-section {
   padding: 6rem 0;
-  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  background: linear-gradient(135deg, #85bffa, #ce97ff);
 }
 
 .values-grid {
@@ -198,7 +198,7 @@
 /* Team Section */
 .team-section {
   padding: 6rem 0;
-  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  background: linear-gradient(135deg, #a4cffa, #c6ff97);
 }
 
 .team-grid {

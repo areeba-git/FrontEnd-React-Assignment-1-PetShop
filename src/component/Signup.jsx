@@ -320,6 +320,25 @@ const Signup = () => {
     return "#059669"; // emerald
   };
 
+  // After successful registration:
+const handleSignupSuccess = async (formData) => {
+  try {
+    const response = await registerUser(formData);
+    
+    // Store auth data
+    localStorage.setItem('authToken', response.token);
+    localStorage.setItem('userData', JSON.stringify(response.user));
+    
+    // Force Navbar to update
+    window.dispatchEvent(new Event('storage'));
+    
+    // Navigate to dashboard
+    navigate('/dashing');
+  } catch (error) {
+    // Handle error
+  }
+};
+
   return (
     <div className="signup-container">
       {/* Background Visual Layer */}
